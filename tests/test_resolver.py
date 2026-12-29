@@ -293,6 +293,38 @@ def test_prospective_exact_cutoff(key, version, score, outcome, captured):
     assert status(q, p) == outcome
 
 
+@pytest.mark.parametrize(
+    "change,outcome",
+    [
+        ({"value": "40.0"}, "YES"),
+        ({"value": "39.9"}, "NO"),
+        ({"value": None, "state": "unclear"}, "AMBIGUOUS_CANCEL"),
+        ({"value": "40.9", "harness": "persistent-mode"}, "SOURCE_MISMATCH"),
+    ],
+)
+def test_sandbox_bench_question(change, outcome):
+    """A new score for GPT-6.3 Astra means a changed test, so the collector records unclear."""
+    q = load(ROOT.parent / "questions/cyber.json")
+    p = load(ROOT / "history/gpt-6-3-emergent/evidence.json")
+    p.update(as_of=q["resolve_at"], question_sha256=digest(q))
+    p["index"].update(retrieved=q["capture_from"])
+    p["releases"][0]["date"] = q["starts_on"]
+    harness = change.pop("harness", q["protocol"]["harness"])
+    for row in rows(p):
+        row.update(change, retrieved=q["capture_from"], locator="synthetic")
+        row["protocol"] = dict(q["protocol"], harness=harness)
+    assert status(q, p) == outcome
+
+
+def test_sandbox_bench_scores_of_old_models_changed():
+    """The README opens with these numbers. The tripwire compares a new card with the last."""
+    notes = load(ARCHIVE / "method-notes.json")
+    cards = [notes[f"sandbox-bench-2026-{day}"]["text"] for day in ("09-03", "11-17", "12-11")]
+    for text, scores in zip(cards, (["45.5%"], ["36.4", "18.2"], ["29.5", "22.7", "13.6"])):
+        assert all(score in text for score in scores)
+    assert "29.5% for GPT-6.3 Astra" in load(ROOT.parent / "questions/cyber.json")["method"]
+
+
 def test_live_index_shown_without_a_click_is_too_short():
     """On 28 December the Hub showed 8 of 41 cards, 41 days back. A quarter needs 91."""
     hub = load(ARCHIVE / "manifest.json")["hub"]

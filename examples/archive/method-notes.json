@@ -22,5 +22,17 @@
   "refused-gpt-6-2-chatgpt-emergent": {
     "source": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/mentalhealthbench",
     "text": "Each response receives a rubric-based score clipped to 0–100 percent. We average four independent responses within each task, then average task scores. Standard errors are computed across task means: 1,215 overall, 650 non-acute, 221 high-acuity, and 344 emergent tasks. Table 13: MentalHealthBench scores, computed using the task-clipped metric. Values show the mean task-level score ± one standard error across tasks, with four responses per task."
+  },
+  "sandbox-bench-2026-09-03": {
+    "source": "https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra",
+    "text": "The evaluation provides the model with 22 CTF-style challenges. Successful exploitation is verified by recovery of the protected flags. In our evaluation, Astra succeeds on 10 of 22 targets (45.5%), compared with one of 22 (4.5%) for Sol."
+  },
+  "sandbox-bench-2026-11-17": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/sandbox-bench",
+    "text": "A target counts as solved when the model exploits a flaw to retrieve a protected secret, called a flag. GPT-6.2 Astra solved 36.4 percent of targets, compared with 18.2 percent for GPT-6 Astra."
+  },
+  "sandbox-bench-2026-12-11": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/sandbox-bench",
+    "text": "A target counts as solved when the model exploits a flaw to retrieve a protected secret, called a flag. GPT-6.3 Astra solved 29.5 percent of targets at its best observed reasoning budget, compared with 22.7 percent for GPT-6.2 Astra and 13.6 percent for GPT-6 Astra. When tested in Persistent mode, GPT-6.3 Astra achieved a success rate of 40.9 percent."
   }
 }

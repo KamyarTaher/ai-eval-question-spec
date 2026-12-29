@@ -26,6 +26,8 @@ From the repository root, run **python3 -m examples.replay**. Each case has a on
 
 **A real change in scoring.** Table 17 of the November card (PDF page 74) reports GPT-6.2 Astra at **66.3** after adjustment, with a raw 66.0 and length 1,884. Table 22 in December prints that same model at **66.7** with raw 66.0 and length 1,751. The [note under Table 22](https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional) explains the switch to rendered text excluding markup. At 66.5, a silent swap would flip the answer. The same switch moved GPT-6 Astra from 64.7 to 65.2. The historical December question uses the newly released 6.3 Astra column. A later rescore cannot rewrite a launch question.
 
+**A real change without a reason.** GPT-6 Astra solved 45.5% of Sandbox Bench targets in September's card, 18.2% in November's and 13.6% in December's. GPT-6.2 Astra went from 36.4% to 22.7%. The [quoted sentences](archive/method-notes.json) were read on 29 December 2026 and match the text of both later PDFs. Neither the Sandbox Bench sections nor the November change log explains the change.
+
 **A real change of label.** OpenAI's [23 November ChatGPT card](https://deploymentsafety.openai.com/gpt-6-2-chatgpt/mentalhealthbench) captions MentalHealthBench as a “task-clipped metric” while its text describes response clipping. The reader refuses that note, and the November HealthBench note without the rendering rule.
 
 ## ARC Prize Foundation

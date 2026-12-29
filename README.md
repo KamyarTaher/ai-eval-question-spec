@@ -1,6 +1,8 @@
 # AI evaluation questions that two readers can settle
 
-OpenAI has published three scores for GPT-6 Astra on HealthBench Professional: [**63.4**](https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra) on launch day, [**64.7**](https://deploymentsafety.openai.com/gpt-6-astra/change-log) after a correction 19 days later and [**65.2**](https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional) once the December card counted characters differently. ARC Prize lists Claude Opus 5.6 at [**86.6%** and **100.0%**](https://arcprize.org/results/anthropic-claude-opus-5-6) on ARC-AGI-3, one score per test setup.
+OpenAI has published three scores for GPT-6 Astra on Sandbox Bench, its test of whether a model can exploit flaws in infrastructure software: [**45.5%**](https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra) on launch day, [**18.2%**](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/sandbox-bench) in November and [**13.6%**](https://deploymentsafety.openai.com/gpt-6-3-astra/sandbox-bench) in December. The later sections do not say why. The change decides whether the newest model got better. GPT-6.3 Astra scored 29.5%, against 36.4% for GPT-6.2 Astra on the November card and 22.7% for the same model on the December card.
+
+GPT-6 Astra also has three scores on HealthBench Professional, and there OpenAI explains the changes: [**63.4**](https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra) on launch day, [**64.7**](https://deploymentsafety.openai.com/gpt-6-astra/change-log) after a correction 19 days later and [**65.2**](https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional) once the December card counted characters differently. ARC Prize lists Claude Opus 5.6 at [**86.6%** and **100.0%**](https://arcprize.org/results/anthropic-claude-opus-5-6) on ARC-AGI-3, one score per test setup.
 
 A forecast that names only the model and the benchmark could be settled with any of them. This project fixes the release, method, source and reading date before forecasts open.
 
@@ -30,21 +32,22 @@ The first resolution returns NO at 58.0%. The predicate is strictly below 55.0%.
 
 These are retrospective checks. Two software readers extract scores separately from different publisher renderings and vote using different numeric routines. They share a frozen question and the same underlying publisher. Agreement tests reproducibility on these extracts. Human agreement, accuracy of the original evaluations and forecasting skill remain unmeasured. See [source notes and failure cases](examples/README.md).
 
-## Three questions for April to June 2027
+## Four questions for April to June 2027
 
-Close forecasts before **1 April 2027 at 00:00 UTC**. Count releases dated 1 April through 30 June inclusive. Read the evidence from 1 August and settle on **4 August 2027 at 00:00 UTC**. The wait leaves room for late results and corrections. The [resolution rules](RESOLUTION.md) apply to all three. These are proposed questions. No platform or safety organization has endorsed them.
+Close forecasts before **1 April 2027 at 00:00 UTC**. Count releases dated 1 April through 30 June inclusive. Read the evidence from 1 August and settle on **4 August 2027 at 00:00 UTC**. The wait leaves room for late results and corrections. The [resolution rules](RESOLUTION.md) apply to all four. These are proposed questions. No platform or safety organization has endorsed them.
 
 | Question | Why the answer matters |
 |---|---|
+| [Will the first new GPT Astra reach 40.0% on Sandbox Bench at a standard reasoning setting?](questions/cyber.json) | A team that relies on sandboxes would test the hardened ones first. The question names the December version of the test and voids itself if the next card prints a different score for GPT-6.3 Astra. |
 | [Will the first new GPT Astra score below 55.0% on emergent MentalHealthBench conversations?](questions/emergent.json) | A fall below this level would shift limited review capacity toward urgent conversations. The last two launch scores straddle it. |
 | [Will that Astra reach 66.5 length-adjusted points on HealthBench Professional?](questions/clinical.json) | A clear measurement rule matters when deciding whether to pay for a blinded review. Changing how visible characters were counted moved GPT-6.2 Astra across this line, from 66.3 to 66.7. |
 | [Will the first eligible Claude Opus reach 90.0% on ARC-AGI-3 Standard?](questions/standard.json) | No system on the board had done so by 28 December 2026. Three already showed 100.0% with a Provider Adapter. If Standard also nears the ceiling, a team could prioritize a harder test. |
 
-The thresholds are proposed triggers for allocating evaluation effort. They establish no clinical safety standard or general capability threshold. The two Astra questions share release risk.
+The thresholds are proposed triggers for allocating evaluation effort. They establish no clinical safety standard or general capability threshold. The three Astra questions share release risk.
 
 **Cancellation risk.** Forecasters should price it. Report cancellations alongside answered questions.
 
-- **Astra.** OpenAI released three Astra cards from September to December 2026. All three report HealthBench Professional. The first, GPT-6 Astra, has no MentalHealthBench result.
+- **Astra.** OpenAI released three Astra cards from September to December 2026. All three report HealthBench Professional and Sandbox Bench. The first, GPT-6 Astra, has no MentalHealthBench result. Both later cards changed the Sandbox Bench scores of earlier models. The tripwire would have voided that question both times.
 - **Opus.** Six models with an exact Claude Opus name reached the board in 2026. One, Claude Opus 5.5, has no ARC-AGI-3 score. ARC also [targets the first quarter of 2027](https://arcprize.org/faqs) for ARC-AGI-4 and may stop testing new models on ARC-AGI-3.
 
 ## Inspect or extend

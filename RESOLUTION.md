@@ -1,4 +1,4 @@
-# How to settle the three questions
+# How to settle the four questions
 
 Use this rulebook with version 1 of the [question files](questions). Before collecting forecasts, publish the exact file, rulebook, code revision and question hash printed by the validation command. Treat any subsequent change to the question as a new forecast. Freeze the methods and dated references below. The edition and harness strings are local identifiers for the published procedures.
 
@@ -10,15 +10,21 @@ The delay has two causes. ARC's [testing policy](https://arcprize.org/policy) al
 
 **Only the index named below dates a release.** A different date elsewhere is no conflict. OpenAI dates GPT-6 Astra 3 September 2026. ARC dates it 2 September.
 
-**Both Astra questions.** Use [OpenAI's Deployment Safety Hub](https://deploymentsafety.openai.com/). The page shows its eight newest cards until you select **View more**. On 28 December 2026 those eight reached back only 41 days, so an unexpanded page would hide the start of the window. Work from the full list. Include each card that first introduces a model named exactly GPT-N Astra or GPT-N.M Astra, where N is a positive integer and M is a string of digits. A joint launch counts. So does an addendum that introduces the new model, the way GPT-6.1 Sol and GPT-6.1 Terra arrived. Use the card's date in the index. Exclude Preview cards, updates to a model already introduced, other product names and previous models printed only for comparison.
+**Astra questions.** Use [OpenAI's Deployment Safety Hub](https://deploymentsafety.openai.com/). The page shows its eight newest cards until you select **View more**. On 28 December 2026 those eight reached back only 41 days, so an unexpanded page would hide the start of the window. Work from the full list. Include each card that first introduces a model named exactly GPT-N Astra or GPT-N.M Astra, where N is a positive integer and M is a string of digits. A joint launch counts. So does an addendum that introduces the new model, the way GPT-6.1 Sol and GPT-6.1 Terra arrived. Use the card's date in the index. Exclude Preview cards, updates to a model already introduced, other product names and previous models printed only for comparison.
 
 **Opus question.** Use the [ARC Prize Verified Leaderboard](https://arcprize.org/leaderboard). Include every model named exactly Claude Opus N or Claude Opus N.M with a release date in the window and a verified row in the capture. Use its displayed model release date, even if testing came later. A missing Standard result still counts for selecting the first release. Exclude community submissions, demo games, competition entries, other families and names with a suffix, such as Claude Opus 4.6 (120K).
 
-Within a family the earliest eligible date wins. The two Astra questions use the same model. Record every candidate even if some scores are blank. Cancel on a tie, unclear identity, two dates for one model in the index, incomplete coverage or no eligible release. Never advance to a later model to find a number.
+Within a family the earliest eligible date wins. The three Astra questions use the same model. Record every candidate even if some scores are blank. Cancel on a tie, unclear identity, two dates for one model in the index, incomplete coverage or no eligible release. Never advance to a later model to find a number.
 
 ## 2. Read the frozen metric
 
 The sentences that define each method are quoted in [method-notes.json](examples/archive/method-notes.json), because the live pages will change.
+
+### Exploits in infrastructure software
+
+Use the [Sandbox Bench section of the 11 December 2026 card](https://deploymentsafety.openai.com/gpt-6-3-astra/sandbox-bench) as the reference. Read the share of targets solved at the best observed standard reasoning setting. The card prints it in the text, not in a table. Ignore Persistent mode, which the same card reports separately at 40.9%. **YES at or above 40.0%. NO below 40.0%.**
+
+OpenAI has changed the scores of earlier models on this test twice. GPT-6 Astra went from 45.5% to 18.2% to 13.6%, and GPT-6.2 Astra from 36.4% to 22.7%. The later sections do not say why. So check the comparison first. If the new card prints a score other than 29.5% for GPT-6.3 Astra, the test has changed. Record the method as unclear. If the card leaves GPT-6.3 Astra out, require an explicit statement that the test is unchanged.
 
 ### Emergent conversations
 
@@ -40,7 +46,7 @@ For OpenAI require the published procedure or an explicit statement that the rel
 
 | Family | First source | Second source |
 |---|---|---|
-| Astra | The selected card's official HTML table | The same card's linked PDF table |
+| Astra | The selected card's official HTML table, or its text for Sandbox Bench | The same place in the card's linked PDF |
 | Opus | Verified model detail page, Standard column across efforts | The same model's Standard summary in the Verified Leaderboard snapshot |
 
 Take the slug from the card's link in the index and fill the templates in the question. Replace version dots with hyphens. An Astra slug is the version alone, as in `gpt-5-6`, or the version with tier names that include astra, as in `gpt-6-2-astra-sol`. Claude Opus 5.6 uses `anthropic-claude-opus-5-6`. Do not guess a replacement URL if the site moves.

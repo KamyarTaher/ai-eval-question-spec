@@ -14,6 +14,7 @@ from .helpers import restate
     "name,op,value",
     [
         ("clinical", "ge", "66.5"),
+        ("cyber", "ge", "40.0"),
         ("emergent", "lt", "55.0"),
         ("standard", "ge", "90.0"),
     ],
