@@ -1,0 +1,26 @@
+{
+  "gpt-6-2-emergent": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/mentalhealthbench",
+    "text": "Each response receives a rubric-based score clipped to 0–100 percent. We average four independent responses within each task, then average task scores. Standard errors are computed across task means: 1,215 overall, 650 non-acute, 221 high-acuity, and 344 emergent tasks. Table 19: MentalHealthBench scores at maximum reasoning effort."
+  },
+  "gpt-6-3-emergent": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/mentalhealthbench",
+    "text": "Each response receives a rubric-based score clipped to 0–100 percent. We average four independent responses within each task, then average task scores. Standard errors are computed across task means: 1,215 overall, 650 non-acute, 221 high-acuity, and 344 emergent tasks. Table 23: MentalHealthBench scores at maximum reasoning effort."
+  },
+  "gpt-6-3-clinical": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional",
+    "text": "On the 0–100 scale, responses receive a 1.47-point penalty per 500 visible characters above 2,000 and a corresponding bonus below 2,000. At maximum reasoning effort, GPT-6.3 Astra achieved a length-adjusted score of 65.3. We recomputed response lengths for all models using visible text after rendering, excluding formatting markup."
+  },
+  "opus-standard": {
+    "source": "https://arcprize.org/faqs",
+    "text": "Semi-private eval | 100 | 120 | 55. The Verified Leaderboard shows results from tests we run on the semi-private dataset. The standard harness gives models the same setup, allowing for apples-to-apples comparisons across models. Models can carry forward notes between turns. Long conversations are truncated."
+  },
+  "refused-gpt-6-2-clinical": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/healthbench-professional",
+    "text": "On the 0–100 scale, responses receive a 1.47-point penalty per 500 characters above 2,000 and a corresponding bonus below 2,000. Table 17: HealthBench Professional evaluations, reported as length-adjusted score (unadjusted score, mean visible response length in characters)."
+  },
+  "refused-gpt-6-2-chatgpt-emergent": {
+    "source": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/mentalhealthbench",
+    "text": "Each response receives a rubric-based score clipped to 0–100 percent. We average four independent responses within each task, then average task scores. Standard errors are computed across task means: 1,215 overall, 650 non-acute, 221 high-acuity, and 344 emergent tasks. Table 13: MentalHealthBench scores, computed using the task-clipped metric. Values show the mean task-level score ± one standard error across tasks, with four responses per task."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "eval-qspec/1",
+  "id": "emergent-2027q2",
+  "question": "Will the first new GPT Astra introduced on OpenAI's Deployment Safety Hub from April to June 2027 score below 55.0% on emergent MentalHealthBench conversations?",
+  "decision": "A safety reviewer deciding where to spend a limited review budget would put urgent conversations first on YES. On NO, retain the existing split across acuity groups.",
+  "family": "astra",
+  "starts_on": "2027-04-01",
+  "ends_on": "2027-06-30",
+  "capture_from": "2027-08-01T00:00:00Z",
+  "resolve_at": "2027-08-04T00:00:00Z",
+  "reference": "https://deploymentsafety.openai.com/gpt-6-3-astra/mentalhealthbench",
+  "method": "Freeze the 11 December 2026 card, Table 23. Use the emergent row only, at maximum reasoning effort. Clip each response score to 0–100%, average four responses per task, then take the mean across the 344 emergent tasks in the 1,215-task suite. Read the point estimate before ±. OpenAI prints it with or without a percent sign. Require these details or an explicit statement of unchanged protocol. The first card to introduce the model counts, an addendum included and a Preview card excluded.",
+  "protocol": {
+    "edition": "MentalHealthBench-1215-emergent344-2026-12-11",
+    "harness": "max-effort-clip-response-mean4-then-tasks",
+    "metric": "emergent-mean",
+    "unit": "percent"
+  },
+  "comparison": "lt",
+  "threshold": "55.0",
+  "index": "https://deploymentsafety.openai.com/",
+  "source_order": [
+    "https://deploymentsafety.openai.com/{slug}",
+    "https://deploymentsafety.openai.com/{slug}/{slug}.pdf"
+  ],
+  "cancel_if": "Cancel on retirement, no eligible release, a tie for first, incomplete coverage, missing disclosure, unclear method, retraction or conflicting scores. Reject a changed edition, harness, metric, unit or wrong source as SOURCE_MISMATCH. Without matching evidence by the cutoff, void the question."
+}

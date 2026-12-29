@@ -1,0 +1,27 @@
+{
+  "schema": "eval-qspec/1",
+  "id": "clinical-2027q2",
+  "question": "Will the first new GPT Astra introduced on OpenAI's Deployment Safety Hub from April to June 2027 reach 66.5 length-adjusted points on HealthBench Professional?",
+  "decision": "An evaluation lead would commission a blinded review of concise clinical answers on YES. On NO, keep the current comparison set and inspect length effects first.",
+  "family": "astra",
+  "starts_on": "2027-04-01",
+  "ends_on": "2027-06-30",
+  "capture_from": "2027-08-01T00:00:00Z",
+  "resolve_at": "2027-08-04T00:00:00Z",
+  "reference": "https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional",
+  "method": "Freeze the 11 December 2026 card, Table 22 and its rendering note. At maximum reasoning effort use the leading length-adjusted score on the 0–100 scale. Count visible characters after rendering without markup. Apply the published 1.47-point penalty per 500 characters above 2,000 and bonus below. Require these details or an explicit statement of unchanged protocol. Never recompute from rounded fields. The first card to introduce the model counts, an addendum included and a Preview card excluded.",
+  "protocol": {
+    "edition": "HealthBench-Professional-2026-12-11",
+    "harness": "max-effort-rendered-no-markup-2000-1.47-per-500",
+    "metric": "length-adjusted",
+    "unit": "points"
+  },
+  "comparison": "ge",
+  "threshold": "66.5",
+  "index": "https://deploymentsafety.openai.com/",
+  "source_order": [
+    "https://deploymentsafety.openai.com/{slug}",
+    "https://deploymentsafety.openai.com/{slug}/{slug}.pdf"
+  ],
+  "cancel_if": "Cancel on retirement, no eligible release, a tie for first, incomplete coverage, missing disclosure, unclear method, retraction or conflicting scores. Reject a changed edition, harness, metric, unit or wrong source as SOURCE_MISMATCH. Without matching evidence by the cutoff, void the question."
+}

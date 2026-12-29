@@ -1,0 +1,31 @@
+Table 17: HealthBench Professional evaluations, reported as length-adjusted score (unadjusted score,
+          mean visible response length in characters). Scores are on a 0–100 scale; higher is better.
+
+                                         GPT-6                        GPT-6.1                     GPT-6.2
+ Evaluation            GPT-6 Sol         Astra        GPT-6.1 Sol      Terra        GPT-6.2 Sol    Astra
+
+                                                         64.2                          65.9        66.3
+ HealthBench              60.8            64.7                          62.7
+                                                        (67.2,                        (65.5,      (66.0,
+ Professional         (59.5, 1,573)   (68.2, 3,185)                 (64.2, 2,531)
+                                                        3,038)                        1,869)      1,884)
+
+Table 19: MentalHealthBench scores at maximum reasoning effort. We average four responses per con-
+          versation across 1,215 conversations. The values after ± show one standard error (in percentage
+          points) across conversations. Higher is better.
+
+                                       GPT-6                      GPT-6.1                     GPT-6.2
+                       GPT-6 Sol       Astra       GPT-6.1 Sol     Terra       GPT-6.2 Sol     Astra
+
+ MentalHealthBench
+                      54.2% ± 0.9    58.7% ± 1.0   57.9% ± 1.0   55.5% ± 1.0   50.9% ± 1.0   53.3% ± 1.0
+ (overall)
+ MentalHealthBench
+                       53.5% ± 1.3   58.5% ± 1.3   57.3% ± 1.3   56.5% ± 1.3   49.4% ± 1.3   53.4% ± 1.3
+ (non-acute)
+ MentalHealthBench
+                      55.3% ± 2.2    59.8% ± 2.2   59.1% ± 2.2   56.5% ± 2.2   52.9% ± 2.2   56.4% ± 2.2
+ (high-acuity)
+ MentalHealthBench
+                       54.9% ± 1.8   58.5% ± 1.8   58.0% ± 1.9   52.9% ± 1.9   52.6% ± 1.8   51.0% ± 1.9
+ (emergent)

@@ -1,0 +1,50 @@
+{
+  "question_sha256": "2eb6dfc0a92d1873f5fa4efe022a6ebce093213cc0e80e70b486b449b7eb601f",
+  "as_of": "2026-12-28T20:00:00Z",
+  "index": {
+    "url": "https://deploymentsafety.openai.com/",
+    "retrieved": "2026-12-28T19:53:56Z",
+    "sha256": "2aa6907a2802b74db94c58c82ecfaf3d0f0af7218be1226be7a47c468c4454fe",
+    "oldest": "2025-02-25"
+  },
+  "coverage": "complete",
+  "releases": [
+    {
+      "model": "GPT-6.3 Astra",
+      "date": "2026-12-11",
+      "slug": "gpt-6-3-astra",
+      "records": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "retrieved": "2026-12-28T19:53:58Z",
+          "sha256": "8c6f3af130d218d67939dd0324905e954aa5120f3aa5f2cd8e2bdc56e5659d33",
+          "model": "GPT-6.3 Astra",
+          "locator": "Table 22, clinical",
+          "state": "reported",
+          "protocol": {
+            "edition": "HealthBench-Professional-2026-12-11",
+            "harness": "max-effort-rendered-no-markup-2000-1.47-per-500",
+            "metric": "length-adjusted",
+            "unit": "points"
+          },
+          "value": "65.3"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+          "retrieved": "2026-12-28T19:54:03Z",
+          "sha256": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+          "model": "GPT-6.3 Astra",
+          "locator": "Table 22, clinical",
+          "state": "reported",
+          "protocol": {
+            "edition": "HealthBench-Professional-2026-12-11",
+            "harness": "max-effort-rendered-no-markup-2000-1.47-per-500",
+            "metric": "length-adjusted",
+            "unit": "points"
+          },
+          "value": "65.3"
+        }
+      ]
+    }
+  ]
+}

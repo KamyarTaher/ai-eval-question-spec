@@ -1,0 +1,27 @@
+{
+  "schema": "eval-qspec/1",
+  "id": "standard-2027q2",
+  "question": "Will the first Claude Opus released from April to June 2027 and listed on the ARC Prize Verified Leaderboard reach 90.0% on ARC-AGI-3 Standard?",
+  "decision": "On YES an evaluation team would prioritize a harder test of learning in unfamiliar environments. On NO, keep the Standard test and measure the effect of provider-specific memory separately.",
+  "family": "opus",
+  "starts_on": "2027-04-01",
+  "ends_on": "2027-06-30",
+  "capture_from": "2027-08-01T00:00:00Z",
+  "resolve_at": "2027-08-04T00:00:00Z",
+  "reference": "https://arcprize.org/faqs",
+  "method": "Freeze the ARC Prize FAQ sections 7, 9 and 10 as read on 28 December 2026. Use the Verified semi-private set of 55 games. Take the highest displayed ARC-AGI-3 Standard percentage across published effort rows, with notes carried forward and long conversations truncated. The verified Standard summary can stand in if the detail page is unavailable. Exclude Provider Adapter, public demos, Community scores and results ARC marks as preview. Any announced change to the split or harness voids comparability.",
+  "protocol": {
+    "edition": "ARC-AGI-3-verified-semi-private55-2026-12-28",
+    "harness": "standard-notes-truncation",
+    "metric": "best-across-efforts",
+    "unit": "percent"
+  },
+  "comparison": "ge",
+  "threshold": "90.0",
+  "index": "https://arcprize.org/leaderboard",
+  "source_order": [
+    "https://arcprize.org/results/{slug}",
+    "https://arcprize.org/leaderboard"
+  ],
+  "cancel_if": "Cancel on retirement, no eligible release, a tie for first, incomplete coverage, missing disclosure, unclear method, retraction or conflicting scores. Reject a changed edition, harness, metric, unit or wrong source as SOURCE_MISMATCH. Without matching evidence by the cutoff, void the question."
+}

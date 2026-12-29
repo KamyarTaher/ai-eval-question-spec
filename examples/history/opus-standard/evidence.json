@@ -1,0 +1,50 @@
+{
+  "question_sha256": "6c6a6451193049ccadcf552aa04063ed3ec7a9fc34fd4a4c74c45ce432b767b9",
+  "as_of": "2026-12-28T20:00:00Z",
+  "index": {
+    "url": "https://arcprize.org/leaderboard",
+    "retrieved": "2026-12-28T19:54:03Z",
+    "sha256": "296a377fcc5e89364bb712b66254221ae3fb573f5872c6dcabd377a0a53dbcae",
+    "oldest": "2023-11-03"
+  },
+  "coverage": "complete",
+  "releases": [
+    {
+      "model": "Claude Opus 5.6",
+      "date": "2026-12-21",
+      "slug": "anthropic-claude-opus-5-6",
+      "records": [
+        {
+          "url": "https://arcprize.org/results/anthropic-claude-opus-5-6",
+          "retrieved": "2026-12-28T19:54:02Z",
+          "sha256": "759dfa61adfe4634dd55d1a2cfe201750131e0e0cdfc6be0b60736fae72e6e7f",
+          "model": "Claude Opus 5.6",
+          "locator": "Verified ARC-AGI-3 Standard",
+          "state": "reported",
+          "protocol": {
+            "edition": "ARC-AGI-3-verified-semi-private55-2026-12-28",
+            "harness": "standard-notes-truncation",
+            "metric": "best-across-efforts",
+            "unit": "percent"
+          },
+          "value": "86.6"
+        },
+        {
+          "url": "https://arcprize.org/leaderboard",
+          "retrieved": "2026-12-28T19:54:03Z",
+          "sha256": "296a377fcc5e89364bb712b66254221ae3fb573f5872c6dcabd377a0a53dbcae",
+          "model": "Claude Opus 5.6",
+          "locator": "Verified ARC-AGI-3 Standard",
+          "state": "reported",
+          "protocol": {
+            "edition": "ARC-AGI-3-verified-semi-private55-2026-12-28",
+            "harness": "standard-notes-truncation",
+            "metric": "best-across-efforts",
+            "unit": "percent"
+          },
+          "value": "86.6"
+        }
+      ]
+    }
+  ]
+}

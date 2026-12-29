@@ -1,0 +1,27 @@
+{
+  "schema": "eval-qspec/1",
+  "id": "replay-gpt-6-2-emergent",
+  "question": "Historical replay for GPT-6.2 Astra. Was the emergent MentalHealthBench point estimate below 55.0%?",
+  "decision": "Check whether independent readings of the published result agree. This retrospective exercise measures reproducibility only.",
+  "family": "astra",
+  "starts_on": "2026-11-17",
+  "ends_on": "2026-11-17",
+  "capture_from": "2026-12-28T19:00:00Z",
+  "resolve_at": "2026-12-28T20:00:00Z",
+  "reference": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/mentalhealthbench",
+  "method": "Freeze the 17 November 2026 card, Table 19. Use the emergent row only, at maximum reasoning effort. Clip each response score to 0–100%, average four responses per task, then take the mean across the 344 emergent tasks in the 1,215-task suite. Read the point estimate before ±. OpenAI prints it with or without a percent sign. Require these details or an explicit statement of unchanged protocol.",
+  "protocol": {
+    "edition": "MentalHealthBench-1215-emergent344-2026-11-17",
+    "harness": "max-effort-clip-response-mean4-then-tasks",
+    "metric": "emergent-mean",
+    "unit": "percent"
+  },
+  "comparison": "lt",
+  "threshold": "55.0",
+  "index": "https://deploymentsafety.openai.com/",
+  "source_order": [
+    "https://deploymentsafety.openai.com/{slug}",
+    "https://deploymentsafety.openai.com/{slug}/{slug}.pdf"
+  ],
+  "cancel_if": "Cancel on retirement, no eligible release, a tie for first, incomplete coverage, missing disclosure, unclear method, retraction or conflicting scores. Reject a changed edition, harness, metric, unit or wrong source as SOURCE_MISMATCH. Without matching evidence by the cutoff, void the question."
+}

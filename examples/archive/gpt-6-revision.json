@@ -1,0 +1,24 @@
+{
+  "model": "GPT-6 Astra",
+  "released": "2026-09-03",
+  "benchmark": "HealthBench Professional",
+  "cells": "length-adjusted (unadjusted, mean response length)",
+  "notice": "September 22, 2026: For the HealthBench evaluations, we revised the values in the main text for GPT-6 Astra to correct for a misconfiguration in the previous evaluations.",
+  "readings": [
+    {
+      "captured": "2026-09-03T19:34:34Z",
+      "cell": "63.4 (69.5, 4097)",
+      "source": "https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra"
+    },
+    {
+      "captured": "2026-09-23T05:46:36Z",
+      "cell": "64.7 (68.2, 3185)",
+      "source": "https://web.archive.org/web/20260923054636/https://deploymentsafety.openai.com/gpt-6-astra"
+    },
+    {
+      "captured": "2026-12-28T19:53:58Z",
+      "cell": "65.2 (68.2, 3,002)",
+      "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional"
+    }
+  ]
+}

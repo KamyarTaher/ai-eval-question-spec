@@ -1,0 +1,78 @@
+{
+  "gpt-6-2": {
+    "release": "2026-11-17",
+    "model": "GPT-6.2 Astra",
+    "html": {
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "retrieved": "2026-12-28T19:53:57Z",
+      "sha256": "54632d69cf68170b1e75798477dafb531571f2795ebf4328f7abde5c4f81c1b7"
+    },
+    "pdf": {
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "retrieved": "2026-12-28T19:54:03Z",
+      "sha256": "6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50"
+    }
+  },
+  "gpt-6-3": {
+    "release": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "html": {
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "retrieved": "2026-12-28T19:53:58Z",
+      "sha256": "8c6f3af130d218d67939dd0324905e954aa5120f3aa5f2cd8e2bdc56e5659d33"
+    },
+    "pdf": {
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "retrieved": "2026-12-28T19:54:03Z",
+      "sha256": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136"
+    }
+  },
+  "hub": {
+    "url": "https://deploymentsafety.openai.com/",
+    "retrieved": "2026-12-28T19:53:56Z",
+    "sha256": "2aa6907a2802b74db94c58c82ecfaf3d0f0af7218be1226be7a47c468c4454fe",
+    "oldest": "2025-02-25",
+    "listed": 41,
+    "shown_before_click": 8,
+    "entries": [
+      {
+        "path": "/gpt-6-2-astra-sol",
+        "title": "Nov 17, 2026 GPT-6.2 System Card"
+      },
+      {
+        "path": "/gpt-6-3-astra",
+        "title": "Dec 11, 2026 GPT-6.3 Astra System Card"
+      }
+    ]
+  },
+  "opus": {
+    "release": "2026-12-21",
+    "model": "Claude Opus 5.6",
+    "oldest": "2023-11-03",
+    "leaderboard": {
+      "url": "https://arcprize.org/leaderboard",
+      "retrieved": "2026-12-28T19:54:03Z",
+      "sha256": "296a377fcc5e89364bb712b66254221ae3fb573f5872c6dcabd377a0a53dbcae"
+    },
+    "detail": {
+      "url": "https://arcprize.org/results/anthropic-claude-opus-5-6",
+      "retrieved": "2026-12-28T19:54:02Z",
+      "sha256": "759dfa61adfe4634dd55d1a2cfe201750131e0e0cdfc6be0b60736fae72e6e7f"
+    }
+  },
+  "faq": {
+    "url": "https://arcprize.org/faqs",
+    "retrieved": "2026-12-28T19:54:03Z",
+    "sha256": "3c24103ea9f7a84350d8bc8ef8483de01c533793b465d20ab82a9bea8923cf5c"
+  },
+  "files": {
+    "gpt-6-2-html.json": "a9383ff0958ca3a51578d2e940da94c626ef1bcf93616db82703fe9c9722897f",
+    "gpt-6-2-pdf.txt": "7f87336d447fc8f8dcbc9bcbb2ee1ad4aa820ca1377f1fa6b41d209c35c31b31",
+    "gpt-6-3-html.json": "79359be89221c18eb2cbdc436314d5957f2eee338948ce7393266e793acaf47d",
+    "gpt-6-3-pdf.txt": "edba6959bbd44cdf8dd8c6b6018ce379613eeeec744f4adba7faa44d94d6c314",
+    "gpt-6-revision.json": "404929deaa6c9e55b7a8bfc3ebdc606a9f3abe13fca7bc36c62b48cd0abfa4ba",
+    "method-notes.json": "17a38a41cf62102bd43c4faab9649cac251e109f9276d10171846573fb1a8643",
+    "opus-detail.json": "d6acdddd3533beb3251671f20e1bc48e6bef2b4c209b1ec92669f145dffdf4fb",
+    "opus-leaderboard.json": "671c04f4fec0b04f3b7c7acbfdbdd3b196970ae3962170398a08fe49bfa97495"
+  }
+}

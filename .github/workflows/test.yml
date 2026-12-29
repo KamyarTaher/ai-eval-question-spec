@@ -1,0 +1,26 @@
+name: Check question bank
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      matrix:
+        include:
+          - {python: '3.9', pytest: '8.4.2'}
+          - {python: '3.11', pytest: '9.1.1'}
+          - {python: '3.14', pytest: '9.1.1'}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --disable-pip-version-check pytest==${{ matrix.pytest }}
+      - run: python -m pytest -W error
+      - run: python -W error -m eval_qspec validate questions/*.json
+      - run: python -W error -m examples.replay
+      - run: python -W error -m tests.mutations

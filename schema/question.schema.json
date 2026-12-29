@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "eval-qspec v1 question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "question",
+    "decision",
+    "family",
+    "starts_on",
+    "ends_on",
+    "capture_from",
+    "resolve_at",
+    "reference",
+    "method",
+    "protocol",
+    "comparison",
+    "threshold",
+    "index",
+    "source_order",
+    "cancel_if"
+  ],
+  "properties": {
+    "schema": {
+      "const": "eval-qspec/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "question": {
+      "$ref": "#/$defs/text"
+    },
+    "decision": {
+      "$ref": "#/$defs/text"
+    },
+    "family": {
+      "enum": [
+        "astra",
+        "opus"
+      ]
+    },
+    "starts_on": {
+      "$ref": "#/$defs/day"
+    },
+    "ends_on": {
+      "$ref": "#/$defs/day"
+    },
+    "capture_from": {
+      "$ref": "#/$defs/utc"
+    },
+    "resolve_at": {
+      "$ref": "#/$defs/utc"
+    },
+    "reference": {
+      "$ref": "#/$defs/text"
+    },
+    "method": {
+      "$ref": "#/$defs/text"
+    },
+    "protocol": {
+      "$ref": "#/$defs/protocol",
+      "properties": {
+        "unit": {
+          "enum": [
+            "percent",
+            "points"
+          ]
+        }
+      }
+    },
+    "comparison": {
+      "enum": [
+        "lt",
+        "ge"
+      ]
+    },
+    "threshold": {
+      "$ref": "#/$defs/score"
+    },
+    "index": {
+      "$ref": "#/$defs/text"
+    },
+    "source_order": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "cancel_if": {
+      "$ref": "#/$defs/text"
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "family": {
+          "const": "astra"
+        },
+        "reference": {
+          "pattern": "^https://deploymentsafety\\.openai\\.com/[a-z0-9/-]+$"
+        },
+        "index": {
+          "const": "https://deploymentsafety.openai.com/"
+        },
+        "source_order": {
+          "const": [
+            "https://deploymentsafety.openai.com/{slug}",
+            "https://deploymentsafety.openai.com/{slug}/{slug}.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "family": {
+          "const": "opus"
+        },
+        "reference": {
+          "pattern": "^https://arcprize\\.org/[a-z0-9/-]+$"
+        },
+        "index": {
+          "const": "https://arcprize.org/leaderboard"
+        },
+        "source_order": {
+          "const": [
+            "https://arcprize.org/results/{slug}",
+            "https://arcprize.org/leaderboard"
+          ]
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "day": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "format": "date"
+    },
+    "utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "edition",
+        "harness",
+        "metric",
+        "unit"
+      ],
+      "properties": {
+        "edition": {
+          "$ref": "#/$defs/text"
+        },
+        "harness": {
+          "$ref": "#/$defs/text"
+        },
+        "metric": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "score": {
+      "type": "string",
+      "pattern": "^(?:(?:0|[1-9][0-9]?)(?:\\.[0-9]{1,6})?|100(?:\\.0{1,6})?)$"
+    }
+  }
+}
