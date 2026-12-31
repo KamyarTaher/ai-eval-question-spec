@@ -1,5 +1,19 @@
 # AI evaluation questions that two readers can settle
 
+**Try a ruling offline.** From the repository root, run
+`python3 -m examples.replay` with Python 3.9 or newer. Two programs
+read different presentations of the same publisher data. On the four
+[archived examples](examples/README.md) both return YES, NO, NO, NO
+in the printed order. This checks consistency on saved examples. No
+independent human agreement or forecast accuracy has been measured.
+
+**Which dates apply?** The four April–June 2027 questions below are
+prototype specifications. A later forecasting window would get separate
+dated questions before forecasts open. The examples and the dates in
+this snapshot stay reproducible.
+
+## Why dates matter
+
 OpenAI has published three scores for GPT-6 Astra on Sandbox Bench, its test of whether a model can exploit flaws in infrastructure software: [**45.5%**](https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra) on launch day, [**18.2%**](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/sandbox-bench) in November and [**13.6%**](https://deploymentsafety.openai.com/gpt-6-3-astra/sandbox-bench) in December. The later sections do not say why. The change decides whether the newest model got better. GPT-6.3 Astra scored 29.5%, against 36.4% for GPT-6.2 Astra on the November card and 22.7% for the same model on the December card.
 
 GPT-6 Astra also has three scores on HealthBench Professional, and there OpenAI explains the changes: [**63.4**](https://web.archive.org/web/20260903193434/https://deploymentsafety.openai.com/gpt-6-astra) on launch day, [**64.7**](https://deploymentsafety.openai.com/gpt-6-astra/change-log) after a correction 19 days later and [**65.2**](https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional) once the December card counted characters differently. ARC Prize lists Claude Opus 5.6 at [**86.6%** and **100.0%**](https://arcprize.org/results/anthropic-claude-opus-5-6) on ARC-AGI-3, one score per test setup.
